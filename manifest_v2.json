@@ -30,19 +30,37 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "downloads/circlestrat.crpack",
-      "versionCode": 1
+      "versionCode": 110,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "1.更新包体，修复旧版无法安装的问题\n2.新增通知icons的适配\n3.新增设置列表icons适配\n4.新增门禁卡适配"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "downloads/circlestrat-xmb11.crpack",
-      "versionCode": 1
+      "versionCode": 110,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "1.更新包体，修复旧版无法安装的问题\n2.新增通知icons的适配\n3.新增设置列表icons适配\n4.新增门禁卡适配"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "downloads/circlestrat-xmb11.crpack",
-      "versionCode": 1
+      "versionCode": 110,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "1.更新包体，修复旧版无法安装的问题\n2.新增通知icons的适配\n3.新增设置列表icons适配\n4.新增门禁卡适配"
+        }
+      ]
     }
   },
   "ext": {
@@ -57,7 +75,7 @@
       "recommended": [
         {
           "type": "resource",
-          "id": "canopus_corona"
+          "id": "corona"
         }
       ]
     }
